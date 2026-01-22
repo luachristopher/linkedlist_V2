@@ -1,0 +1,8 @@
+C:\Users\ACT-STUDENT\Desktop\linkedlistactivity\bin\Debug\linkedlistactivity.exe.config
+C:\Users\ACT-STUDENT\Desktop\linkedlistactivity\bin\Debug\linkedlistactivity.exe
+C:\Users\ACT-STUDENT\Desktop\linkedlistactivity\bin\Debug\linkedlistactivity.pdb
+C:\Users\ACT-STUDENT\Desktop\linkedlistactivity\obj\Debug\linkedlistactivity.csproj.AssemblyReference.cache
+C:\Users\ACT-STUDENT\Desktop\linkedlistactivity\obj\Debug\linkedlistactivity.csproj.CoreCompileInputs.cache
+C:\Users\ACT-STUDENT\Desktop\linkedlistactivity\obj\Debug\linkedlistactivity.exe
+C:\Users\ACT-STUDENT\Desktop\linkedlistactivity\obj\Debug\linkedlistactivity.pdb
+C:\Users\ACT-STUDENT\Desktop\linkedlistactivity\obj\Debug\linkedlistactivity.exe.config

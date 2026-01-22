@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "linkedlistactivity", "linkedlistactivity.csproj", "{F8DDF94A-510F-4C77-A8FC-5BC515F12AFB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F8DDF94A-510F-4C77-A8FC-5BC515F12AFB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F8DDF94A-510F-4C77-A8FC-5BC515F12AFB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F8DDF94A-510F-4C77-A8FC-5BC515F12AFB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F8DDF94A-510F-4C77-A8FC-5BC515F12AFB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2BB90123-21DF-42F4-B2EB-95E249D07C1F}
+	EndGlobalSection
+EndGlobal
